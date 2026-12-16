@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ormoc City Interactive Hazard & Evacuation WebGIS</title>
+
+  <!-- Leaflet.js CSS CDN (Module 1 & 4) -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+
+  <!-- Custom Stylesheet (Module 2 & 3) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Semantic Header (Module 1) -->
+  <header class="app-header">
+    <div class="header-title">
+      <h1>Ormoc City Hazard &amp; Evacuation WebGIS</h1>
+      <p>Disaster Risk Reduction &amp; Management (DRRM) Spatial Decision Support</p>
+    </div>
+    <div class="header-badge">
+      <span>Study Area: Ormoc City, Leyte</span>
+    </div>
+  </header>
+
+  <!-- Semantic Main Workspace (Module 1 & 3) -->
+  <main class="app-workspace">
+    <!-- Left Sidebar / Control & Legend Panel (Module 1, 3, 11) -->
+    <aside class="sidebar">
+      <section class="panel-card">
+        <h2>Layer &amp; Risk Filter</h2>
+        <div class="filter-group">
+          <label><input type="checkbox" id="chk-flood" checked /> Flood-Prone Zones</label>
+          <label><input type="checkbox" id="chk-landslide" checked /> Landslide-Prone Areas</label>
+          <label><input type="checkbox" id="chk-evac" checked /> Evacuation Centers</label>
+        </div>
+      </section>
+
+      <!-- Flood-Aware Shortest Route Finder -->
+      <section class="panel-card route-card">
+        <h2>Shortest Safe Evacuation Route</h2>
+        <p class="helper-text">
+          Select an origin or click any point on the map to compute the shortest route avoiding <strong>High-Risk Flood Zones</strong>.
+        </p>
+
+        <label for="origin-select" class="input-label">Starting Location:</label>
+        <select id="origin-select">
+          <option value="11.0055,124.6075">Ormoc City Plaza / Poblacion (Flood Risk)</option>
+          <option value="11.0125,124.6038">Brgy. Tambulilid (Anilao Riverbank)</option>
+          <option value="11.0098,124.6118">Brgy. Alegria (Malbasag Riverbank)</option>
+          <option value="11.0235,124.6012">Brgy. Linao Crossing</option>
+          <option value="10.9965,124.6152">Brgy. Punta / Coastal Zone</option>
+          <option value="11.0410,124.6220">Brgy. Dolores Upland</option>
+        </select>
+
+        <div class="btn-row">
+          <button id="btn-route" class="btn-primary">Find Safest Route</button>
+          <button id="btn-clear-route" class="btn-secondary">Clear</button>
+        </div>
+
+        <div id="route-summary" class="route-summary hidden"></div>
+      </section>
+
+      <!-- Map Legend (Module 11) -->
+      <section class="panel-card">
+        <h2>Map Legend</h2>
+        <ul class="legend-list">
+          <li><span class="swatch high-risk"></span> High Risk (Flood / Landslide)</li>
+          <li><span class="swatch mod-risk"></span> Moderate Risk (Flood / Landslide)</li>
+          <li><span class="swatch low-risk"></span> Low Risk (Flood / Landslide)</li>
+          <li><span class="swatch evac-safe"></span> Evacuation Center (Safe Shelter)</li>
+          <li><span class="swatch ref-hall"></span> Ormoc CDRRMO / City Hall Reference</li>
+          <li><span class="swatch route-line"></span> Flood-Safe Evacuation Route</li>
+        </ul>
+      </section>
+
+      <!-- Dataset Summary -->
+      <section class="panel-card stats-card">
+        <h2>Spatial Dataset Summary</h2>
+        <div id="dataset-stats">Loading GeoJSON features...</div>
+      </section>
+    </aside>
+
+    <!-- Dedicated Map Container (Module 3 & 4) -->
+    <section class="map-wrapper">
+      <div id="map" aria-label="Ormoc City Interactive Hazard Map"></div>
+    </section>
+  </main>
+
+  <!-- Semantic Footer (Module 1) -->
+  <footer class="app-footer">
+    <span>Advanced ICT for Geodetic Engineering &bull; Spatial Data Format: GeoJSON (EPSG:4326)</span>
+    <span>Reference Datum: WGS 84 &bull; Ormoc City, Leyte, Philippines</span>
+  </footer>
+
+  <!-- Leaflet.js JavaScript CDN (Module 1 & 4) -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+
+  <!-- Main WebGIS Application Logic (Module 12) -->
+  <script src="script.js"></script>
+</body>
+</html>
