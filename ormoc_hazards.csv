@@ -1,0 +1,19 @@
+id,name,feature_type,risk_level,latitude,longitude,capacity_or_notes
+1,Anilao River Lower Reach (Brgy. Tambulilid - Poblacion),Flood,High,11.0085,124.6052,Severe riverine flash flood zone; water depth 1.5m - 3.0m during heavy typhoon rainfall.
+2,Malbasag River Bank (Brgy. Alegria - San Pablo),Flood,High,11.0092,124.6115,High velocity overflow corridor; mandatory pre-emptive evacuation required.
+3,Ormoc Poblacion Commercial Core,Flood,High,11.0052,124.6078,Urban drainage congestion and river backflow; depth up to 1.8m.
+4,Brgy. Linao Creek Lowland Zone,Flood,Moderate,11.0228,124.6015,Moderate sheet flooding (0.5m - 1.2m) during sustained monsoon rains.
+5,Brgy. Punta Coastal Surge & Estuary Zone,Flood,High,11.0105,124.5996,Exposed to Ormoc Bay storm surge and tidal backwater flooding.
+6,Brgy. Cogon Commercial & Highway Strip,Flood,Low,11.0155,124.6122,Minor street-level ponding (<0.3m); generally passable for emergency vehicles.
+7,Brgy. Donghol Floodplain,Flood,Moderate,11.0175,124.602,Agricultural and residential floodplain along Anilao tributary; moderate flood risk.
+8,Brgy. Ipil Lowland Coastal Margin,Flood,Moderate,10.9775,124.635,Moderate storm surge and creek overflow susceptibility; monitor PAGASA advisories.
+9,Brgy. Dolores Upland Slope,Landslide,High,11.0415,124.6225,Steep volcanic terrain susceptible to rainfall-induced landslides and debris flow.
+10,Brgy. Milagro Escarpment Zone,Landslide,High,11.048,124.631,High landslide susceptibility along road cuts and steep agricultural slopes.
+11,Brgy. Cabintan Highland Ridge,Landslide,Moderate,11.055,124.642,Moderate slope instability during prolonged rainfall events; monitor tension cracks.
+12,Brgy. Liberty Foothill Slope,Landslide,Low,11.033,124.6285,Gentle rolling terrain with low mass-wasting susceptibility.
+13,New Ormoc City Hall Complex (Brgy. Cogon),Evacuation Center,Safe,11.0158,124.6132,"Capacity: 1,200 persons | Elevated concrete facility with backup power and CDRRMO command post."
+14,Eastern Visayas State University (EVSU) - Ormoc Campus,Evacuation Center,Safe,11.0112,124.6158,"Capacity: 1,500 persons | Multi-story reinforced classrooms outside major floodplains."
+15,Linao National High School,Evacuation Center,Safe,11.0268,124.5988,Capacity: 900 persons | Primary northern barangay evacuation shelter with medical triage area.
+16,Camp Downes Covered Court & School Complex,Evacuation Center,Safe,11.0022,124.6245,"Capacity: 1,000 persons | Elevated eastern shelter safe from coastal storm surge."
+17,Ipil National High School,Evacuation Center,Safe,10.9855,124.6185,Capacity: 850 persons | Primary southern Ormoc evacuation hub along National Highway.
+18,Ormoc City Superdome,Evacuation Center,Safe,11.0038,124.6062,"Capacity: 2,500 persons | Large indoor arena; used for wind/storm shelter (verify flood access routes first)."

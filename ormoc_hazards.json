@@ -1,0 +1,156 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Anilao River Lower Reach (Brgy. Tambulilid - Poblacion)",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "latitude": 11.0085,
+        "longitude": 124.6052,
+        "capacity_or_notes": "Severe riverine flash flood zone; water depth 1.5m - 3.0m during heavy typhoon rainfall."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6025, 11.0145],
+            [124.6062, 11.0145],
+            [124.6075, 11.004],
+            [124.6035, 11.004],
+            [124.6025, 11.0145]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Malbasag River Bank (Brgy. Alegria - San Pablo)",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "latitude": 11.0092,
+        "longitude": 124.6115,
+        "capacity_or_notes": "High velocity overflow corridor; mandatory pre-emptive evacuation required."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6095, 11.0138],
+            [124.6132, 11.0138],
+            [124.6135, 11.0048],
+            [124.6098, 11.0048],
+            [124.6095, 11.0138]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Ormoc Poblacion Commercial Core",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "latitude": 11.0052,
+        "longitude": 124.6078,
+        "capacity_or_notes": "Urban drainage congestion and river backflow; depth up to 1.8m."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6055, 11.0075],
+            [124.6102, 11.0075],
+            [124.6102, 11.0032],
+            [124.6055, 11.0032],
+            [124.6055, 11.0075]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Brgy. Linao Creek Lowland Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "latitude": 11.0228,
+        "longitude": 124.6015,
+        "capacity_or_notes": "Moderate sheet flooding (0.5m - 1.2m) during sustained monsoon rains."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.599, 11.0252],
+            [124.6042, 11.0252],
+            [124.6042, 11.0205],
+            [124.599, 11.0205],
+            [124.599, 11.0252]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Brgy. Punta Coastal Surge & Estuary Zone",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "latitude": 11.0105,
+        "longitude": 124.5996,
+        "capacity_or_notes": "Exposed to Ormoc Bay storm surge and tidal backwater flooding."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.5975, 11.013],
+            [124.6015, 11.013],
+            [124.6015, 11.008],
+            [124.5975, 11.008],
+            [124.5975, 11.013]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Brgy. Cogon Commercial & Highway Strip",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "latitude": 11.0155,
+        "longitude": 124.6122,
+        "capacity_or_notes": "Minor street-level ponding (<0.3m); generally passable for emergency vehicles."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6105, 11.018],
+            [124.615, 11.018],
+            [124.615, 11.0138],
+            [124.6105, 11.0138],
+            [124.6105, 11.018]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "Brgy. Donghol Floodplain",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "latitude": 11.0175,
+        "longitude": 
