@@ -4,6 +4,102 @@
     {
       "type": "Feature",
       "properties": {
+        "id": 1,
+        "name": "Anilao River Lower Reach (Brgy. Tambulilid - Poblacion)",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "latitude": 11.0085,
+        "longitude": 124.6052,
+        "capacity_or_notes": "Severe riverine flash flood zone; water depth 1.5m - 3.0m during heavy typhoon rainfall."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6025, 11.0145],
+            [124.6062, 11.0145],
+            [124.6075, 11.004],
+            [124.6035, 11.004],
+            [124.6025, 11.0145]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Malbasag River Bank (Brgy. Alegria - San Pablo)",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "latitude": 11.0092,
+        "longitude": 124.6115,
+        "capacity_or_notes": "High velocity overflow corridor; mandatory pre-emptive evacuation required."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6095, 11.0138],
+            [124.6132, 11.0138],
+            [124.6135, 11.0048],
+            [124.6098, 11.0048],
+            [124.6095, 11.0138]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Ormoc Poblacion Commercial Core",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "latitude": 11.0052,
+        "longitude": 124.6078,
+        "capacity_or_notes": "Urban drainage congestion and river backflow; depth up to 1.8m."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6055, 11.0075],
+            [124.6102, 11.0075],
+            [124.6102, 11.0032],
+            [124.6055, 11.0032],
+            [124.6055, 11.0075]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Brgy. Linao Creek Lowland Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "latitude": 11.0228,
+        "longitude": 124.6015,
+        "capacity_or_notes": "Moderate sheet flooding (0.5m - 1.2m) during sustained monsoon rains."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.599, 11.0252],
+            [124.6042, 11.0252],
+            [124.6042, 11.0205],
+            [124.599, 11.0205],
+            [124.599, 11.0252]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "id": 5,
         "name": "Brgy. Punta Coastal Surge & Estuary Zone",
         "feature_type": "Flood",
@@ -16,29 +112,326 @@
         "type": "Polygon",
         "coordinates": [
           [
-            [
-              124.5975,
-              11.013
-            ],
-            [
-              124.6015,
-              11.013
-            ],
-            [
-              124.6015,
-              11.008
-            ],
-            [
-              124.5975,
-              11.008
-            ],
-            [
-              124.5975,
-              11.013
-            ]
+            [124.5975, 11.013],
+            [124.6015, 11.013],
+            [124.6015, 11.008],
+            [124.5975, 11.008],
+            [124.5975, 11.013]
           ]
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Brgy. Cogon Commercial & Highway Strip",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "latitude": 11.0155,
+        "longitude": 124.6122,
+        "capacity_or_notes": "Minor street-level ponding (<0.3m); generally passable for emergency vehicles."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6105, 11.018],
+            [124.615, 11.018],
+            [124.615, 11.0138],
+            [124.6105, 11.0138],
+            [124.6105, 11.018]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "Brgy. Donghol Floodplain",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "latitude": 11.0175,
+        "longitude": 124.602,
+        "capacity_or_notes": "Agricultural and residential floodplain along Anilao tributary; moderate flood risk."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.5995, 11.0198],
+            [124.6048, 11.0198],
+            [124.6048, 11.015],
+            [124.5995, 11.015],
+            [124.5995, 11.0198]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Brgy. Ipil Lowland Coastal Margin",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "latitude": 10.9775,
+        "longitude": 124.635,
+        "capacity_or_notes": "Moderate storm surge and creek overflow susceptibility; monitor PAGASA advisories."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.633, 10.98],
+            [124.6375, 10.98],
+            [124.6375, 10.975],
+            [124.633, 10.975],
+            [124.633, 10.98]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Brgy. Dolores Upland Slope",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "latitude": 11.0415,
+        "longitude": 124.6225,
+        "capacity_or_notes": "Steep volcanic terrain susceptible to rainfall-induced landslides and debris flow."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.619, 11.0445],
+            [124.626, 11.0445],
+            [124.626, 11.0385],
+            [124.619, 11.0385],
+            [124.619, 11.0445]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "Brgy. Milagro Escarpment Zone",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "latitude": 11.048,
+        "longitude": 124.631,
+        "capacity_or_notes": "High landslide susceptibility along road cuts and steep agricultural slopes."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6275, 11.051],
+            [124.6345, 11.051],
+            [124.6345, 11.045],
+            [124.6275, 11.045],
+            [124.6275, 11.051]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "Brgy. Cabintan Highland Ridge",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "latitude": 11.055,
+        "longitude": 124.642,
+        "capacity_or_notes": "Moderate slope instability during prolonged rainfall events; monitor tension cracks."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6385, 11.058],
+            [124.6455, 11.058],
+            [124.6455, 11.052],
+            [124.6385, 11.052],
+            [124.6385, 11.058]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "Brgy. Liberty Foothill Slope",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "latitude": 11.033,
+        "longitude": 124.6285,
+        "capacity_or_notes": "Gentle rolling terrain with low mass-wasting susceptibility."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [124.6255, 11.036],
+            [124.6315, 11.036],
+            [124.6315, 11.03],
+            [124.6255, 11.03],
+            [124.6255, 11.036]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "New Ormoc City Hall Complex (Brgy. Cogon)",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 11.0158,
+        "longitude": 124.6132,
+        "capacity_or_notes": "Capacity: 1,200 persons | Elevated concrete facility with backup power and CDRRMO command post."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6132, 11.0158]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "Eastern Visayas State University (EVSU) - Ormoc Campus",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 11.0112,
+        "longitude": 124.6158,
+        "capacity_or_notes": "Capacity: 1,500 persons | Multi-story reinforced classrooms outside major floodplains."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6158, 11.0112]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "Linao National High School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 11.0268,
+        "longitude": 124.5988,
+        "capacity_or_notes": "Capacity: 900 persons | Primary northern barangay evacuation shelter with medical triage area."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.5988, 11.0268]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "Camp Downes Covered Court & School Complex",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 11.0022,
+        "longitude": 124.6245,
+        "capacity_or_notes": "Capacity: 1,000 persons | Elevated eastern shelter safe from coastal storm surge."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6245, 11.0022]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "Ipil National High School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 10.9855,
+        "longitude": 124.6185,
+        "capacity_or_notes": "Capacity: 850 persons | Primary southern Ormoc evacuation hub along National Highway."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6185, 10.9855]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "Ormoc City Superdome",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 11.0038,
+        "longitude": 124.6062,
+        "capacity_or_notes": "Capacity: 2,500 persons | Large indoor arena; used for wind/storm shelter (verify flood access routes first)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6062, 11.0038]
       }
     }
   ]
 }
+```[cite: 10, 11, 12]
+
+---
+
+### 2. Complete `ormoc_hazards.csv`
+
+```csv
+id,name,feature_type,risk_level,latitude,longitude,capacity_or_notes
+1,Anilao River Lower Reach (Brgy. Tambulilid - Poblacion),Flood,High,11.0085,124.6052,Severe riverine flash flood zone; water depth 1.5m - 3.0m during heavy typhoon rainfall.
+2,Malbasag River Bank (Brgy. Alegria - San Pablo),Flood,High,11.0092,124.6115,High velocity overflow corridor; mandatory pre-emptive evacuation required.
+3,Ormoc Poblacion Commercial Core,Flood,High,11.0052,124.6078,Urban drainage congestion and river backflow; depth up to 1.8m.
+4,Brgy. Linao Creek Lowland Zone,Flood,Moderate,11.0228,124.6015,Moderate sheet flooding (0.5m - 1.2m) during sustained monsoon rains.
+5,Brgy. Punta Coastal Surge & Estuary Zone,Flood,High,11.0105,124.5996,Exposed to Ormoc Bay storm surge and tidal backwater flooding.
+6,Brgy. Cogon Commercial & Highway Strip,Flood,Low,11.0155,124.6122,Minor street-level ponding (<0.3m); generally passable for emergency vehicles.
+7,Brgy. Donghol Floodplain,Flood,Moderate,11.0175,124.602,Agricultural and residential floodplain along Anilao tributary; moderate flood risk.
+8,Brgy. Ipil Lowland Coastal Margin,Flood,Moderate,10.9775,124.635,Moderate storm surge and creek overflow susceptibility; monitor PAGASA advisories.
+9,Brgy. Dolores Upland Slope,Landslide,High,11.0415,124.6225,Steep volcanic terrain susceptible to rainfall-induced landslides and debris flow.
+10,Brgy. Milagro Escarpment Zone,Landslide,High,11.048,124.631,High landslide susceptibility along road cuts and steep agricultural slopes.
+11,Brgy. Cabintan Highland Ridge,Landslide,Moderate,11.055,124.642,Moderate slope instability during prolonged rainfall events; monitor tension cracks.
+12,Brgy. Liberty Foothill Slope,Landslide,Low,11.033,124.6285,Gentle rolling terrain with low mass-wasting susceptibility.
+13,New Ormoc City Hall Complex (Brgy. Cogon),Evacuation Center,Safe,11.0158,124.6132,"Capacity: 1,200 persons | Elevated concrete facility with backup power and CDRRMO command post."
+14,Eastern Visayas State University (EVSU) - Ormoc Campus,Evacuation Center,Safe,11.0112,124.6158,"Capacity: 1,500 persons | Multi-story reinforced classrooms outside major floodplains."
+15,Linao National High School,Evacuation Center,Safe,11.0268,124.5988,Capacity: 900 persons | Primary northern barangay evacuation shelter with medical triage area.
+16,Camp Downes Covered Court & School Complex,Evacuation Center,Safe,11.0022,124.6245,"Capacity: 1,000 persons | Elevated eastern shelter safe from coastal storm surge."
+17,Ipil National High School,Evacuation Center,Safe,10.9855,124.6185,Capacity: 850 persons | Primary southern Ormoc evacuation hub along National Highway.
+18,Ormoc City Superdome,Evacuation Center,Safe,11.0038,124.6062,"Capacity: 2,500 persons | Large indoor arena; used for wind/storm shelter (verify flood access routes first)."
+```[cite: 10, 11, 12]
+
+---
+
+### How to Replace Them & Verify on Your Site
+
+<Steps>
+  <Step subtitle="2 min" title="Update Both Files in Your Repository">
+    Open `ormoc_hazards.geojson` in your GitHub repository (`ormoc-hazard-web-gis2`), click the **pencil icon** to edit, select all (`Ctrl + A`), paste the updated GeoJSON block above, and click **Commit changes...**. Repeat for `ormoc_hazards.csv` using the updated CSV block above (making sure both filenames have exact spelling and no `.txt` at the end).
+    *Verification:* Both `ormoc_hazards.geojson` and `ormoc_hazards.csv` show recent commit timestamps in the repository file list.
+  </Step>
+  <Step subtitle="1 min" title="Hard-Refresh Your Live Map">
+    Wait about 1 minute for GitHub Pages to finish rebuilding, open your live WebGIS page, and press **`Ctrl + F5`** to clear cached files.
+    *Verification:* All hazard zones and evacuation markers render on the map without red 404 errors in the browser console (`F12`).
+  </Step>
+  <Step subtitle="1 min" title="Check Brgy. Punta and Brgy. Ipil on the Map">
+    Click **Brgy. Punta Coastal Surge & Estuary Zone** and **Brgy. Ipil Lowland Coastal Margin** on the map to inspect their popups and placement.
+    *Verification:* Both zones sit along the coastal/shoreline side rather than far out in Ormoc Bay, and their popups display `11.0105° N, 124.5996° E` and `10.9775° N, 124.6350° E`[cite: 11, 12].
+  </Step>
+</Steps>
+
+For a quick walkthrough on replacing a file's contents directly in a GitHub repository, search YouTube for **"how to edit and replace file contents on github"**. If any polygon edge still touches water where you don't want it, tell me which feature and we can adjust its corner coordinates.
